@@ -1,0 +1,28 @@
+{
+  "name": "neo146",
+  "version": "1.0.0",
+  "description": "neo146 — минималистичный аварийный шлюз, обеспечивающий доступ к интернет-контенту через SMS и Markdown",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "lint": "tsc --noEmit"
+  },
+  "license": "AGPL-3.0-or-later",
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^26.6.12",
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "multer": "^2.5.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}

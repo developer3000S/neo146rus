@@ -1,15 +1,8 @@
 .env
 .env.local
 .vscode
+node_modules/
+dist/
 # Project-specific
 neo146.db
 neo146
-# Go
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-*.test
-*.out
-go.work
